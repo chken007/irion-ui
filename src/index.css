@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* CommerceIQ-inspired light theme */
+:root {
+  --bg-primary: #F5F6FA;
+  --bg-secondary: #EBEDF3;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F0F2F8;
+  --bg-sidebar: #1A222C;
+  --bg-sidebar-hover: #242F3D;
+  --bg-sidebar-active: #1E3A5F;
+  --text-primary: #1A2332;
+  --text-secondary: #5A6D80;
+  --text-muted: #8A9BB0;
+  --text-sidebar: #B0BEC5;
+  --text-sidebar-active: #FFFFFF;
+  --accent-blue: #007BFF;
+  --accent-teal: #00A896;
+  --accent-green: #28A745;
+  --accent-red: #DC3545;
+  --accent-orange: #F0A030;
+  --accent-purple: #7C3AED;
+  --accent-pink: #E91E63;
+  --border-color: #E2E6ED;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A0AEC0;
+}
+
+/* Recharts tooltip overrides */
+.recharts-default-tooltip {
+  background-color: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+  box-shadow: var(--shadow-md) !important;
+}
+.recharts-tooltip-label {
+  color: var(--text-secondary) !important;
+}
+.recharts-tooltip-item {
+  color: var(--text-primary) !important;
+}
